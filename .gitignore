@@ -1,0 +1,24 @@
+﻿# ---- personal / large media (never commit) ----
+Footage/
+clips_out/
+v2_beats/
+v2_text/
+_inv/
+_contact_sheets/
+_scenes/
+benchmark/
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+# generated lists / intermediates
+_list.txt
+_montage_raw.mp4
+_v2_raw.mp4
+edited_us.m4a
+# your specific hand-picked timestamps (personal curation) -- uncomment to share as example
+clips.csv
+text_config.py
