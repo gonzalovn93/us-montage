@@ -8,6 +8,10 @@ Built entirely with **free, open-source tools**: [`ffmpeg`](https://ffmpeg.org) 
 
 ---
 
+![A beat from the film: two feathered panels, paired by age, glowing out of black](docs/demo.jpg)
+
+*A split-screen beat — the (500) Days `grow up together` look, built from soft panels on black.*
+
 ## What this repo is
 
 - A **method** for making "parallel-life" montages from raw home footage.
@@ -75,3 +79,5 @@ The code is the *easy* part. The film works because of the **curation** — know
 ---
 
 *Made with ffmpeg, Python, and ~90 hours of family tapes. 🤍*
+
+

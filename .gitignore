@@ -22,3 +22,5 @@ edited_us.m4a
 # your specific hand-picked timestamps (personal curation) -- uncomment to share as example
 clips.csv
 text_config.py
+!docs/demo.jpg
+__pycache__/
