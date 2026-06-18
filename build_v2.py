@@ -20,7 +20,7 @@ def esc(p): return p.replace("\\","/").replace(":","\\:")
 
 CROP = {"anita_age0_SMILE":220,"gonza_age1_a":-300,"gonza_age1_b":-300,"anita_age2_e":460,
         "anita_age2_anniversary":390,"anita_age3_show":-200,"gonza_age3_a":240,"gonza_age5_e":-150,
-        "gonza_age5_c":-250,"anita_age5_YACHT_dream":-50,"anita_age2_b":-350,"anita_age5_r":-100,"gonza_age7_a":250}
+        "gonza_age5_c":-250,"anita_age5_YACHT_dream":-50,"anita_age2_b":-350,"anita_age5_r":-100,"gonza_age7_a":250,"gonza_age1_c":350}
 
 PAIRS = [
  ("gonza_age0_a","anita_age0_SMILE",4.0),("gonza_age1_d","anita_age1_a",3.2),
@@ -45,7 +45,7 @@ except ImportError:
      "mid":"…but life was already\npreparing us for each other.",
      "c1":"Happy anniversary.","c2":"Forever starts soon.","c3":"01.01.26",
     }
-TDUR = {"open":4.5,"mid":4.5,"c1":3.2,"c2":3.5,"c3":4.5}
+TDUR = {"open":3.0,"mid":4.5,"c1":3.2,"c2":3.5,"c3":4.5}
 
 os.makedirs(SEG, exist_ok=True); os.makedirs(TXT, exist_ok=True)
 pass  # reuse existing beats
@@ -99,7 +99,17 @@ def render_text(key,dur,out):
                 "-c:v","libx264","-preset","medium","-crf","19",out]).returncode==0
 
 beats=[("text","open",TDUR["open"])]
+# --- custom opening (introduce each -> pairs -> mid singles -> bridge); pairs 0-4 retired ---
+beats.append(("solo","gonza_age1_d","L",2.7))                              # meet Gonzalo (mom holding)
+beats.append(("solo","anita_age0_SMILE","R",2.7))                          # meet Anita (cradle)
+beats.append(("split","gonza_age1_c","anita_age1_with_DAD_scene",4.0))     # balloon | bride
+beats.append(("split","gonza_age1_b","anita_age1_sleepy",4.0))             # computer | sleeping
+beats.append(("solo","anita_age1_f","R",2.0))                              # her solo (walking)
+beats.append(("solo","gonza_age2_i","L",2.0))                              # his counterpart (trampoline)
+beats.append(("split","gonza_age2_g","anita_age1_b",4.0))                  # bridge to threshold
+# --- body unchanged: pairs 5..23 (HI/swimming singles onward) ---
 for i,(g,a,d) in enumerate(PAIRS):
+    if i < 5: continue
     if i==12: beats.append(("text","mid",TDUR["mid"]))
     if i in KEEP or i%2==0: beats.append(("split",g,a,d))
     else:
@@ -127,12 +137,15 @@ for p in [PROJ+r"\edited_us.m4a", PROJ+r"\*.mp3", r"C:\Gonzalo\Video Anita 8*\*.
     h=glob.glob(p)
     if h: song=h[0]; break
 grade="curves=r='0/0.04 0.5/0.5 1/0.96':b='0/0.06 1/0.94',eq=saturation=0.9:contrast=1.02,noise=alls=5:allf=t"
-final=os.path.join(PROJ,"MONTAGE_V3_FINAL.mp4")
+final=os.path.join(PROJ,"MONTAGE_V4.mp4")
 run(["ffmpeg","-y","-i",raw,"-i",song,"-filter_complex",
      f"[0:v]{grade}[v];[1:a]afade=t=out:st={max(total-3,0):.1f}:d=3,atrim=0:{total:.1f}[a]",
      "-map","[v]","-map","[a]","-c:v","libx264","-preset","medium","-crf","20",
      "-pix_fmt","yuv420p","-movflags","+faststart","-c:a","aac","-b:a","192k","-shortest",final])
 print("DONE ->",final)
+
+
+
 
 
 

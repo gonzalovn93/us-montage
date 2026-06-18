@@ -12,7 +12,7 @@ rows = [
  (r"Gonza\VIDEO 3 - 1994.mp4","00:13:29",12,"gonza_age1_a"),
  (r"Gonza\VIDEO 9 - Sep 1995-Abril 1996.mp4","00:31:48",12,"gonza_age1_b"),
  (r"Gonza\VIDEO 3 - 1994.mp4","00:45:49",12,"gonza_age1_c"),
- (r"Gonza\VIDEO 4 - 1994-1995.mp4","00:56:10",12,"gonza_age1_d"),
+ (r"Gonza\VIDEO 4 - 1994-1995.mp4","00:56:11.6",12,"gonza_age1_d"),
  (r"Gonza\VIDEO 4 - 1994-1995.mp4","01:15:45",12,"gonza_age2_a"),
  (r"Gonza\VIDEO 4 - 1994-1995.mp4","01:33:01",12,"gonza_age2_b"),
  (r"Gonza\VIDEO 4 - 1994-1995.mp4","01:37:20",12,"gonza_age2_c"),
@@ -22,7 +22,7 @@ rows = [
  (r"Gonza\VIDEO 5 - Feb 1995.mp4","00:06:20",16,"gonza_age2_must"),
  (r"Gonza\VIDEO 6 - Abril 1995.mp4","00:09:49",12,"gonza_age2_f"),
  (r"Gonza\VIDEO 6 - Abril 1995.mp4","00:22:14",16,"gonza_age2_scene"),
- (r"Gonza\VIDEO 7 - Mayo 1995.mp4","01:42:47",12,"gonza_age2_g"),
+ (r"Gonza\VIDEO 7 - Mayo 1995.mp4","01:42:48.3",12,"gonza_age2_g"),
  (r"Gonza\VIDEO 8 - Junio 1995.mp4","00:08:44",12,"gonza_age2_h"),
  (r"Gonza\VIDEO 8 - Junio 1995.mp4","00:55:03",12,"gonza_age2_i"),
  (r"Gonza\VIDEO 9 - Sep 1995-Abril 1996.mp4","01:46:57",12,"gonza_age3_a"),
@@ -115,6 +115,10 @@ with open(r"C:\Users\gonza\anniversary-montage\clips.csv","w",encoding="utf-8") 
     fh.write(out)
 g=sum(1 for r in rows if "gonza" in r[3]); a=sum(1 for r in rows if "anita" in r[3])
 print(f"Wrote {len(rows)} rows: {g} gonza, {a} anita")
+
+
+
+
 
 
 
