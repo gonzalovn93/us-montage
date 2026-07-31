@@ -4,7 +4,7 @@ Turn **hours of old home-video tapes** into a cinematic split-screen montage whe
 
 Built entirely with **free, open-source tools**: [`ffmpeg`](https://ffmpeg.org) + a few small Python scripts. **No CapCut, no Premiere, no timeline.** Every cut, crop, fade, the feathered split-screen, the text cards and the music edit are just `ffmpeg` filter graphs, orchestrated by code.
 
-> **The story.** I made this as an 8th-anniversary gift. Both our fathers had digitized their home-video tapes and handed them to us on flash drives, so I ended up with **37 tapes — 63 hours** of my wife and me as kids, years before we met. The goal: the opening of *(500) Days of Summer* — two lives growing up side by side, set to Regina Spektor's *"Us"* — ending on a bride-&-groom beat and our wedding date. I wasn't planning to *code* a video… but it turned out to be the most controllable, repeatable way to do it. We got married on 11.06.26.
+> **The story.** I made this as an 8th-anniversary gift. Both our fathers had digitized their home-video tapes and handed them to us on flash drives, so I ended up with **37 tapes — 63 hours** of my wife and me as kids, years before we met. The goal: the opening of *(500) Days of Summer* — two lives growing up side by side, set to Regina Spektor's *"Us"* — ending on a bride-&-groom beat and a date card. I wasn't planning to *code* a video… but it turned out to be the most controllable, repeatable way to do it.
 
 ---
 
