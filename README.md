@@ -10,7 +10,7 @@ Built entirely with **free, open-source tools**: [`ffmpeg`](https://ffmpeg.org) 
 
 ![The ending beat: the two of us as kids, dressed as groom and bride, in feathered panels on black](docs/demo.jpg)
 
-*The last beat before the cards — the two of us at four, in costume, twenty-five years before the actual wedding.*
+*The last beat before the cards — the two of us as kids, in costume, decades before the actual wedding.*
 
 ## What this repo is
 
