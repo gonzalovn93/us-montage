@@ -4,18 +4,18 @@ Turn **hours of old home-video tapes** into a cinematic split-screen montage whe
 
 Built entirely with **free, open-source tools**: [`ffmpeg`](https://ffmpeg.org) + a few small Python scripts. **No CapCut, no Premiere, no timeline.** Every cut, crop, fade, the feathered split-screen, the text cards and the music edit are just `ffmpeg` filter graphs, orchestrated by code.
 
-> **The story.** I made this as an 8th-anniversary gift. I had ~**90 hours** of digitized family tapes of my fiancée and me as kids. The goal: the opening of *(500) Days of Summer* — two lives growing up side by side, set to Regina Spektor's *"Us"* — ending on a bride-&-groom beat and our wedding date. I wasn't planning to *code* a video… but it turned out to be the most controllable, repeatable way to do it.
+> **The story.** I made this as an 8th-anniversary gift. Both our fathers had digitized their home-video tapes and handed them to us on flash drives, so I ended up with **37 tapes — 63 hours** of my wife and me as kids, years before we met. The goal: the opening of *(500) Days of Summer* — two lives growing up side by side, set to Regina Spektor's *"Us"* — ending on a bride-&-groom beat and our wedding date. I wasn't planning to *code* a video… but it turned out to be the most controllable, repeatable way to do it. We got married on 11.06.26.
 
 ---
 
-![A beat from the film: two feathered panels, paired by age, glowing out of black](docs/demo.jpg)
+![The ending beat: the two of us as kids, dressed as groom and bride, in feathered panels on black](docs/demo.jpg)
 
-*A split-screen beat — the (500) Days `grow up together` look, built from soft panels on black.*
+*The last beat before the cards — the two of us at four, in costume, twenty-five years before the actual wedding.*
 
 ## What this repo is
 
 - A **method** for making "parallel-life" montages from raw home footage.
-- A tiny **toolkit** — 3 Python scripts wrapping `ffmpeg` — that took me from 90 hours of tape to a finished 2:16 film.
+- A tiny **toolkit** — 3 Python scripts wrapping `ffmpeg` — that took me from 63 hours of tape to a finished 2:15 film.
 
 It is **not** the footage itself (that's personal/private and git-ignored). It's the *recipe* + the *machine*.
 
@@ -33,7 +33,7 @@ It is **not** the footage itself (that's personal/private and git-ignored). It's
 | Step | What | Tool |
 |------|------|------|
 | 1. Inventory | List every tape, duration, resolution | `montage_helper.py scan` |
-| 2. Make it searchable | 1 timestamped thumbnail / 30s → skim 90h in minutes | `montage_helper.py sheets` |
+| 2. Make it searchable | 1 timestamped thumbnail / 30s → skim 63h in minutes | `montage_helper.py sheets` |
 | 3. Hand-pick | Choose moments by timestamp into a list | you + `gen_clips.py` |
 | 4. Trim | Cut clean, uniform clips (fast even deep in a 2h tape) | `montage_helper.py trim` |
 | 5. Assemble | Feathered split/solo panels, text cards, ending | `build_v2.py` |
@@ -78,6 +78,6 @@ The code is the *easy* part. The film works because of the **curation** — know
 
 ---
 
-*Made with ffmpeg, Python, and ~90 hours of family tapes. 🤍*
+*Made with ffmpeg, Python, and 63 hours of family tapes. 🤍*
 
 
